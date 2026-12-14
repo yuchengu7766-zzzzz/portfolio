@@ -1,6 +1,6 @@
 ---
 title: "Navigating Human Bias in Public Health AI: A Leader's Perspective"
-subtitle: "Artifact 4 · AIML-500 Leadership Paper"
+subtitle: "Artifact 5 · AIML-500 Leadership Paper"
 description: "A leadership paper on how human choices, such as proxy variables and outcome definitions, carry bias into health algorithms, and the practices I commit to as a leader in health data science."
 ---
 
@@ -31,6 +31,19 @@ In 2019, Obermeyer and colleagues showed in *Science* that a widely used tool fo
   <div><b>Before building:</b> question whether the proxy measures what matters</div>
   <div><b>During evaluation:</b> check results across subgroups, not only overall accuracy</div>
   <div><b>After deployment:</b> keep human judgment and invite people to raise concerns</div>
+</div>
+```
+
+### Six leadership strategies at a glance
+
+```{=html}
+<div class="cards">
+  <div><span class="n">1</span><b>Question proxies</b>Ask whether a variable truly measures what matters before using it.</div>
+  <div><span class="n">2</span><b>Check across groups</b>Review results by race, gender, age, place, and income, not only overall.</div>
+  <div><span class="n">3</span><b>Document limits</b>State assumptions and possible sources of bias in every report.</div>
+  <div><span class="n">4</span><b>Keep human judgment</b>Treat models as support for decisions, not final answers.</div>
+  <div><span class="n">5</span><b>Review with diverse eyes</b>Include different backgrounds and roles to catch blind spots.</div>
+  <div><span class="n">6</span><b>Lead change openly</b>Start small, share problems, and welcome concerns about bias.</div>
 </div>
 ```
 
@@ -97,7 +110,7 @@ To show how human choices introduce bias into AI systems, using a well-documente
 3. **Connected it to my own work.** I reflected on how variable definitions in HIV survey research shape what results appear to show.
 4. **Wrote a personal value statement and strategies.** I turned that value into six practices a team can actually follow.
 5. **Used AI for language only.** I used Claude to refine language and improve clarity, then reviewed and edited the final content myself.
-6. **Adapted it for this portfolio.** I added the visual of how bias moved through the algorithm, the three points where a leader can intervene, and evidence from the Activity 4.3 simulation showing how I applied these ideas.
+6. **Adapted it for this portfolio.** I added the visual of how bias moved through the algorithm, the three points where a leader can intervene, and evidence from the Activity 4.3 simulation showing how I applied these ideas. After peer review, I also added a one-glance summary of the six strategies so readers can see them before reading the full paper.
 
 ## Tools and Technologies Used
 

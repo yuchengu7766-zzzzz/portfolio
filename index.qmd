@@ -361,7 +361,7 @@ This portfolio is written for people who decide whether and how AI is used in gl
 - **Public health organizations and research teams**, who work with sensitive survey and clinical data and need AI methods that protect privacy and avoid bias.
 - **Hiring managers for responsible AI and health data science roles**, who are looking for someone who can connect population health evidence with practical AI evaluation.
 
-**Why it is relevant to them:** each artifact shows one skill these readers need. I can build and test a safe AI tool (Artifact 1), choose the right method for the data (Artifact 2), read AI health claims critically (Artifact 3), and lead teams to keep AI fair and transparent (Artifact 4).
+**Why it is relevant to them:** each artifact shows one skill these readers need. I can put today's AI claims in historical perspective (Artifact 1), build and test a safe AI tool (Artifact 2), choose the right method for the data (Artifact 3), read AI health claims critically (Artifact 4), and lead teams to keep AI fair and transparent (Artifact 5).
 
 ## Artifacts
 
@@ -372,13 +372,21 @@ Each artifact is a finished piece of work from my AIML-500 coursework, with the 
   <li>
     <span class="ai-num">1</span>
     <div class="ai-main">
+      <h3><a href="ai-timeline.html">From Turing to Transformers: A Timeline of AI</a></h3>
+      <p>A visual timeline of AI from 1950 to 2026, showing the booms, the two AI winters, and how data, chips, and cloud computing made today's deep learning and generative AI possible.</p>
+    </div>
+    <div class="ai-meta"><span class="ai-type">Timeline presentation</span><span class="ai-skill">Putting AI claims in historical perspective</span></div>
+  </li>
+  <li>
+    <span class="ai-num">2</span>
+    <div class="ai-main">
       <h3><a href="hiv-disclosure-assistant.html">HIV Disclosure Support Assistant</a></h3>
       <p>A tested AI assistant that helps people think through HIV status disclosure safely and helps researchers summarize PHIA data, built with Design Thinking and verified sources only.</p>
     </div>
     <div class="ai-meta"><span class="ai-type">Chatbot</span><span class="ai-skill">Building and testing a safe AI tool</span></div>
   </li>
   <li>
-    <span class="ai-num">2</span>
+    <span class="ai-num">3</span>
     <div class="ai-main">
       <h3><a href="ml-vs-dl.html">Machine Learning vs. Deep Learning: Choosing the Right Approach</a></h3>
       <p>A case-study report comparing telecom churn prediction and Apple's Face ID to show how the type of data should decide between traditional machine learning and deep learning.</p>
@@ -386,7 +394,7 @@ Each artifact is a finished piece of work from my AIML-500 coursework, with the 
     <div class="ai-meta"><span class="ai-type">Case study report</span><span class="ai-skill">Matching the method to the data</span></div>
   </li>
   <li>
-    <span class="ai-num">3</span>
+    <span class="ai-num">4</span>
     <div class="ai-main">
       <h3><a href="nolla-health-ai.html">Can AI Help with Acne Care Without Losing Human Oversight?</a></h3>
       <p>My healthcare case study from a group newsletter on commercial AI: an evaluation of Nolla Health's AI-assisted acne care pilot that separates company claims, such as a 0.900 AUROC, from what has been independently shown.</p>
@@ -394,7 +402,7 @@ Each artifact is a finished piece of work from my AIML-500 coursework, with the 
     <div class="ai-meta"><span class="ai-type">Newsletter case study, group</span><span class="ai-skill">Reading AI health claims critically</span></div>
   </li>
   <li>
-    <span class="ai-num">4</span>
+    <span class="ai-num">5</span>
     <div class="ai-main">
       <h3><a href="human-bias-public-health-ai.html">Navigating Human Bias in Public Health AI: A Leader's Perspective</a></h3>
       <p>How a convenient proxy variable carried racial bias into a widely used health algorithm, and six leadership practices I use to keep public health data and AI tools fair and transparent.</p>

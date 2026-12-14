@@ -162,6 +162,27 @@ body.home main.content { max-width: 1080px; margin-left: auto; margin-right: aut
 .ai-type { font-size: .85rem; color: var(--slate); }
 .ai-skill { font-size: .92rem; font-weight: 600; color: var(--ink); line-height: 1.35; }
 
+/* Visual summaries (added for peer feedback) */
+.decide { margin: 1.2rem 0 1.4rem; font-family: var(--sans); }
+.decide .q { background: var(--ink); color: #fff; border-radius: 4px; padding: 10px 14px; font-weight: 700; font-size: .95rem; text-align: center; }
+.decide .paths { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+.decide .path { background: #fff; border: 1px solid var(--rule); border-top: 3px solid var(--teal); border-radius: 4px; padding: 12px 14px; font-size: .9rem; line-height: 1.45; }
+.decide .path.dl { border-top-color: var(--ochre); }
+.decide .path .if { display: block; font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; color: var(--slate); margin-bottom: 4px; }
+.decide .path b { display: block; font-size: 1.05rem; color: var(--teal); margin-bottom: 6px; }
+.decide .path.dl b { color: var(--ochre); }
+.decide .path ul { margin: 0; padding-left: 1.1rem; }
+.decide .path li { margin: 2px 0; }
+.flow .step.human { border-top-color: var(--ochre); }
+.flow .step.human b { color: var(--ochre); }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 1rem 0 1.6rem; font-family: var(--sans); }
+.cards div { background: #fff; border: 1px solid var(--rule); border-radius: 4px; padding: 12px 14px; font-size: .88rem; line-height: 1.45; color: var(--slate); }
+.cards div b { display: block; color: var(--ink); font-size: .95rem; margin-bottom: 4px; }
+.cards div .n { display: block; font-size: 1.5rem; font-weight: 800; color: var(--teal); line-height: 1; margin-bottom: 6px; }
+@media (max-width: 680px) {
+  .decide .paths, .cards { grid-template-columns: 1fr; }
+}
+
 /* ---------- Small screens & motion ---------- */
 @media (max-width: 900px) {
   .hero { grid-template-columns: 1fr; gap: 2rem; padding-top: 2.2rem; }

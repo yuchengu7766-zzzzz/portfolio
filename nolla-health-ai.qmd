@@ -1,6 +1,6 @@
 ---
 title: "Can AI Help with Acne Care Without Losing Human Oversight?"
-subtitle: "Artifact 3 · AIML-500 AI Business Newsletter (Group Project)"
+subtitle: "Artifact 4 · AIML-500 AI Business Newsletter (Group Project)"
 description: "A healthcare case study from a group newsletter on commercial AI, evaluating Nolla Health's AI-assisted acne care pilot in Utah: what the product does, what its model metrics actually mean, and what still needs to be proven."
 ---
 
@@ -28,6 +28,18 @@ The newsletter explains what each product does, how it could change business dec
 - **How it works:** identity check, medical questions, a five-angle face scan, AI review, and, in the pilot's first stage, approval of each prescription by two physicians.
 - **Commercial impact:** faster, cheaper access for patients and possibly more doctor time for difficult cases, set against the lack of independent clinical evidence.
 - **Limitations:** skin-tone differences, missed diagnoses, privacy, side effects, and who is responsible if something goes wrong.
+
+### At a glance: where people stay in control
+
+```{=html}
+<div class="flow">
+  <div class="step"><b>1 · Intake</b>Identity check and medical questions</div>
+  <div class="step"><b>2 · Face scan</b>Photos from five angles</div>
+  <div class="step"><b>3 · AI review</b>The model assesses the acne and suggests a treatment</div>
+  <div class="step human"><b>4 · Two physicians</b>Both must approve before any prescription is issued</div>
+</div>
+<p class="flow-note">In the pilot's first stage, the AI never prescribes on its own. The key question for any health program is what evidence would justify removing step 4.</p>
+```
 
 ```{=html}
 <div class="stats">
@@ -68,7 +80,7 @@ To analyze a real, newly launched AI product in healthcare and explain its busin
 3. **Interpreted the model metrics.** I explained AUROC for non-technical readers and labeled the 0.900 and 0.914 results as internal, retrospective evaluations.
 4. **Mapped the human oversight.** I summarized the patient pathway (intake, face scan and AI review, two-physician approval, prescription) to show where people stay in control.
 5. **Integrated with the group.** Our group combined the three case studies into one newsletter with a shared structure and a cross-industry comparison of how much human review each use of AI needs.
-6. **Revised for this portfolio.** I found that the PDF export had silently dropped emphasized text in ten places. In my section, one sentence's meaning was reversed: it read that an AUROC of 0.900 "does mean" 90% accuracy. I restored the missing text across the newsletter and corrected that sentence.
+6. **Revised for this portfolio.** I found that the PDF export had silently dropped emphasized text in ten places. In my section, one sentence's meaning was reversed: it read that an AUROC of 0.900 "does mean" 90% accuracy. I restored the missing text across the newsletter and corrected that sentence. After peer review, I also added a visual of the patient pathway to show where human oversight happens.
 
 ## Tools and Technologies Used
 

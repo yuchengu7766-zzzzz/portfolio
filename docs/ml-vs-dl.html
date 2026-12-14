@@ -106,20 +106,24 @@ ul.task-list li input[type="checkbox"] {
     </a>
     <ul class="dropdown-menu" aria-labelledby="nav-menu-artifacts">    
         <li>
+    <a class="dropdown-item" href="./ai-timeline.html">
+ <span class="dropdown-text">Artifact 1: AI &amp; ML Timeline</span></a>
+  </li>  
+        <li>
     <a class="dropdown-item" href="./hiv-disclosure-assistant.html">
- <span class="dropdown-text">Artifact 1: HIV Disclosure Assistant</span></a>
+ <span class="dropdown-text">Artifact 2: HIV Disclosure Assistant</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./ml-vs-dl.html">
- <span class="dropdown-text">Artifact 2: ML vs.&nbsp;DL</span></a>
+ <span class="dropdown-text">Artifact 3: ML vs.&nbsp;DL</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./nolla-health-ai.html">
- <span class="dropdown-text">Artifact 3: AI in Healthcare</span></a>
+ <span class="dropdown-text">Artifact 4: AI in Healthcare</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./human-bias-public-health-ai.html">
- <span class="dropdown-text">Artifact 4: Bias in Public Health AI</span></a>
+ <span class="dropdown-text">Artifact 5: Bias in Public Health AI</span></a>
   </li>  
     </ul>
   </li>
@@ -144,6 +148,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#introduction" id="toc-introduction" class="nav-link" data-scroll-target="#introduction">Introduction</a></li>
   <li><a href="#description" id="toc-description" class="nav-link" data-scroll-target="#description">Description</a>
   <ul class="collapse">
+  <li><a href="#at-a-glance-which-approach-fits" id="toc-at-a-glance-which-approach-fits" class="nav-link" data-scroll-target="#at-a-glance-which-approach-fits">At a glance: which approach fits?</a></li>
   <li><a href="#what-this-means-for-global-health" id="toc-what-this-means-for-global-health" class="nav-link" data-scroll-target="#what-this-means-for-global-health">What this means for global health</a></li>
   </ul></li>
   <li><a href="#objective" id="toc-objective" class="nav-link" data-scroll-target="#objective">Objective</a></li>
@@ -164,7 +169,7 @@ ul.task-list li input[type="checkbox"] {
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Machine Learning vs.&nbsp;Deep Learning: Choosing the Right Approach</h1>
-<p class="subtitle lead">Artifact 2 · AIML-500 Case Study Report</p>
+<p class="subtitle lead">Artifact 3 · AIML-500 Case Study Report</p>
 </div>
 
 <div>
@@ -206,6 +211,35 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>Deep learning:</strong> Apple’s Face ID, which uses Convolutional Neural Networks (CNNs) trained on over a billion images to recognize faces from raw pixels.</li>
 </ul>
 <p>For each case, I explain <strong>why the chosen approach fits the problem and why the other approach does not</strong>, then compare both side by side.</p>
+<section id="at-a-glance-which-approach-fits" class="level3">
+<h3 class="anchored" data-anchor-id="at-a-glance-which-approach-fits">At a glance: which approach fits?</h3>
+<div class="decide" role="figure" aria-label="Decision guide: structured data points to traditional machine learning; raw unstructured data points to deep learning">
+  <div class="q">Start with the data: what does one record look like?</div>
+  <div class="paths">
+    <div class="path">
+      <span class="if">If it is a structured table</span>
+      <b>Traditional machine learning</b>
+      <ul>
+        <li>Rows and defined columns, such as customer records or PHIA survey data</li>
+        <li>Works with small to moderate samples</li>
+        <li>Runs on an ordinary computer</li>
+        <li>Results can be explained to staff</li>
+      </ul>
+      <p style="margin:.5rem 0 0"><i>Example: churn prediction with an SVM</i></p>
+    </div>
+    <div class="path dl">
+      <span class="if">If it is raw and unstructured</span>
+      <b>Deep learning</b>
+      <ul>
+        <li>Images, audio, or free text, such as faces or medical scans</li>
+        <li>Needs very large labeled datasets</li>
+        <li>Needs specialized hardware (GPUs)</li>
+        <li>Harder to explain, often more accurate</li>
+      </ul>
+      <p style="margin:.5rem 0 0"><i>Example: Face ID with CNNs</i></p>
+    </div>
+  </div>
+</div>
 <div class="stats">
   <div class="stat"><b>2</b><span>real-world cases analyzed</span></div>
   <div class="stat"><b>6</b><span>factors compared: data type, features, data size, computing, explainability, priority</span></div>
@@ -257,6 +291,7 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
+</section>
 <section id="what-this-means-for-global-health" class="level3">
 <h3 class="anchored" data-anchor-id="what-this-means-for-global-health">What this means for global health</h3>
 <p>The same reasoning applies to my own field. Much of the data HIV programs work with, such as PHIA survey records, is <strong>structured</strong>: one row per respondent with clearly defined variables. Like churn data, this kind of data is usually a better fit for traditional machine learning, which works with moderate sample sizes and keeps results explainable to program staff. Deep learning becomes the better choice when the data is <strong>raw and unstructured</strong>, such as medical images, and large labeled datasets and computing resources are available.</p>
@@ -273,7 +308,7 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>Selected and researched two cases.</strong> I chose one example of each approach and found real-world evidence: a peer-reviewed churn study in <em>PLOS ONE</em> and Apple’s official Face ID security documentation.</li>
 <li><strong>Built the argument.</strong> For each case, I explained why the chosen approach fits and why the opposite approach does not, using four questions: What type of data is it? How much data is there? Do the results need to be explained? What does it cost?</li>
 <li><strong>Revised against the rubric.</strong> I checked that every claim was supported by a source, made numbers consistent throughout, removed one claim my sources did not support, and formatted citations in APA style.</li>
-<li><strong>Adapted it for this portfolio.</strong> I added the global health section above to show how the same decision framework applies to HIV survey data.</li>
+<li><strong>Adapted it for this portfolio.</strong> I added the global health section above to show how the same decision framework applies to HIV survey data. After peer review, I added a visual decision guide so readers can see the main idea before reading the details.</li>
 </ol>
 </section>
 <section id="tools-and-technologies-used" class="level2">

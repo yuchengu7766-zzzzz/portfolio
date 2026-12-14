@@ -1,6 +1,6 @@
 ---
 title: "HIV Disclosure Support Assistant"
-subtitle: "Artifact 1 · AIML-500 AI Lab"
+subtitle: "Artifact 2 · AIML-500 AI Lab"
 description: "An AI chatbot that helps people living with HIV think through disclosure safely, and helps researchers summarize PHIA survey data without inventing numbers."
 ---
 
